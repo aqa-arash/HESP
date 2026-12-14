@@ -1,44 +1,53 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Build outputs & compiled objects
+build/
 *.o
 *.obj
-
-# Precompiled Headers
+*.ko
+*.elf
+*.d
 *.gch
 *.pch
-
-# Compiled Dynamic libraries
 *.so
 *.dylib
 *.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
 *.a
 *.lib
-
-# Executables
+*.la
+*.lai
 *.exe
 *.out
 *.app
 
-# Ignore all VTK files
+# Project executables
+stream-base
+stream-omp-host
+stream-cuda
+julia_cpu
+julia_cuda
+md
+md-gpu
+initialVTKmaker
+sphere-initializer
+
+# Generated simulation outputs & logs
+output/
+initial/
+images/
+logs/
+runtimes.txt
+*.err
+julia_*.png
+julia_*_metadata.txt
+
+# Generated VTK files (keep curated initial inputs)
 *.vtk
-# Exceptions: Do not ignore these VTK files
-!initial.vtk
-!initialCircle.vtk
-!initialLightHeavy.vtk
-!initialPingPong.vtk
-Exercise 3/omp/initialVTKmaker
-Exercise 3/omp/initialVTKmaker
-Exercise 3/omp/initialVTKmaker
-Exercise 3/omp/md
+!**/inputs/*.vtk
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+.Rhistory
+*.swp
+__pycache__/
+*.pyc
